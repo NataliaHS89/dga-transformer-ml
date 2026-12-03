@@ -2,7 +2,7 @@
 
 Tugas pengganti UAS, S2 Teknik FTUI (MKP), 16 Desember 2026.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NataliaHS89/dga-transformer-ml/blob/main/notebooks/01_transformer_fault_hybrid.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NataliaHS89/dga-transformer-ml/blob/main/01_dga_hybrid.ipynb)
 
 ## Tujuan
 Menguji apakah fitur berbasis fisika (model termal, penuaan isolasi) dan sensor akustik meningkatkan deteksi gangguan trafo.
