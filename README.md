@@ -18,8 +18,8 @@ Lima skenario fitur (S1-S5), tiga model (LogReg, RF, XGB), 5-fold stratified CV,
 - Sensor akustik dan sinyal menaikkan F1-macro dari sekitar 0,72 ke sekitar 0,96.
 - Fitur edge/jaringan tidak informatif (kontrol negatif).
 
-![Confusion matrix S4](https://raw.githubusercontent.com/NataliaHS89/dga-transformer-ml/main/cm_S4.png)
-![SHAP S4](https://raw.githubusercontent.com/NataliaHS89/dga-transformer-ml/main/shap_S4.png)
+![Confusion matrix S4](result/cm_S4.png)
+![SHAP S4](result/shap_S4.png)
 
 ## Keterbatasan
 Data publik kemungkinan sintetis; belum divalidasi dengan data lapangan PLN.
